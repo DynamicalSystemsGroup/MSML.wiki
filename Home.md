@@ -1,1 +1,1 @@
-Welcome to the MSML wiki!
+Welcome to the MSML wiki! This wiki is for the developer documentation, if you are a user please use the documentation folder.
